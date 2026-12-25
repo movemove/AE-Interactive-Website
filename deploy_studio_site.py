@@ -29,7 +29,7 @@ _XHTML_LINKS = "\n".join(
 _SITEMAP_URLS = "\n".join(
     f"""  <url>
     <loc>{"https://appengine.fun/" if c == "en" else f"https://appengine.fun/?lang={c}"}</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
 {_XHTML_LINKS}
     <changefreq>weekly</changefreq>
     <priority>{"1.0" if c == "en" else "0.9"}</priority>
