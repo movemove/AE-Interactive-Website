@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26",
+  "studio": {
+    "name": "AE Interactive",
+    "website": "https://appengine.fun",
+    "googlePlayDevUrl": "https://play.google.com/store/apps/dev?id=5059451572320505833"
+  },
+  "sectionTitle": {
+    "en": "More Apps by AE Interactive",
+    "zh-Hant": "AE Interactive 更多作品",
+    "zh-Hans": "AE Interactive 更多作品",
+    "ja": "AE Interactive のアプリ",
+    "ko": "AE Interactive 다른 앱",
+    "es": "Más apps de AE Interactive"
+  },
+  "ctaLabel": {
+    "en": "Get",
+    "zh-Hant": "免費下載",
+    "zh-Hans": "免费下载",
+    "ja": "入手",
+    "ko": "받기",
+    "es": "Obtener"
+  },
+  "apps": [
+    {
+      "id": "stilltide",
+      "category": "wellness",
+      "iosAppId": "6849401079",
+      "iosBundleId": "com.chiangkevin.stilltide",
+      "androidPackage": "fun.appengine.stilltide",
+      "iconUrl": "https://appengine.fun/images/icon_stilltide.webp",
+      "websiteUrl": "https://stilltide.appengine.fun",
+      "accentHex": "#82C6FC",
+      "regions": ["*"],
+      "priority": 100,
+      "affinity": ["workouttimer", "roadshield", "nihongo", "englishgo", "koreango", "espanolgo", "mandaringo"],
+      "name": {
+        "en": "Stilltide",
+        "zh-Hant": "靜潮 Stilltide",
+        "zh-Hans": "静潮 Stilltide",
+        "ja": "Stilltide",
+        "ko": "Stilltide",
+        "es": "Stilltide"
+      },
+      "tagline": {
+        "en": "Sleep & Calm Audio · 438 sessions + white noise",
+        "zh-Hant": "三語深眠引導與立體聲自然白噪音",
+        "zh-Hans": "三语深眠引导与立体声自然白噪音",
+        "ja": "睡眠・リラックス音声＆自然ホワイトノイズ",
+        "ko": "수면 오디오 438편 & 자연 백색소음",
+        "es": "Sueño profundo, calma y ruido blanco estéreo"
+      }
+    },
+    {
+      "id": "workouttimer",
+      "category": "fitness",
+      "iosAppId": "6811742209",
+      "iosBundleId": "com.chiangkevin.workouttimer",
+      "androidPackage": "fun.appengine.workouttimer",
+      "iconUrl": "https://appengine.fun/images/icon_workouttimer.webp",
+      "websiteUrl": "https://workout.appengine.fun",
+      "accentHex": "#30D158",
+      "regions": ["*"],
+      "priority": 95,
+      "affinity": ["stilltide", "roadshield", "nihongo", "englishgo", "koreango", "espanolgo", "mandaringo"],
+      "name": {
+        "en": "Workout Timer",
+        "zh-Hant": "Workout Timer 健身計時",
+        "zh-Hans": "Workout Timer 健身计时",
+        "ja": "Workout Timer",
+        "ko": "Workout Timer",
+        "es": "Workout Timer"
+      },
+      "tagline": {
+        "en": "Zero-ad HIIT & Tabata with 7 HD video coaches",
+        "zh-Hant": "零廣告 HIIT / Tabata 真人語音與影片帶練",
+        "zh-Hans": "零广告 HIIT / Tabata 真人语音与视频跟练",
+        "ja": "広告ゼロ HIIT・Tabata 音声コーチタイマー",
+        "ko": "무광고 HIIT · 타바타 보이스 코치 타이머",
+        "es": "HIIT y Tabata sin anuncios con 7 coaches HD"
+      }
+    },
+    {
+      "id": "roadshield",
+      "category": "drive",
+      "iosAppId": "6847914814",
+      "iosBundleId": "com.chiangkevin.roadshield",
+      "androidPackage": "fun.appengine.roadshield",
+      "iconUrl": "https://appengine.fun/images/icon_roadshield.webp",
+      "websiteUrl": "https://roadshield.appengine.fun",
+      "accentHex": "#F59E0B",
+      "regions": ["TW"],
+      "priority": 92,
+      "affinity": ["workouttimer", "stilltide", "nihongo", "englishgo", "koreango"],
+      "name": {
+        "en": "RoadShield Taiwan",
+        "zh-Hant": "路盾測速 RoadShield",
+        "zh-Hans": "路盾测速 RoadShield",
+        "ja": "路盾測速 (台湾)",
+        "ko": "RoadShield 대만",
+        "es": "RoadShield Taiwán"
+      },
+      "tagline": {
+        "en": "Taiwan speed camera & average-speed voice alerts",
+        "zh-Hant": "台灣國台語真人測速照相・區間測速・科技執法",
+        "zh-Hans": "台湾国台语真人测速照相・区间测速提醒",
+        "ja": "台湾全土の速度取締り＆区間速度アラート",
+        "ko": "대만 전역 과속·구간 단속 카메라 음성 알림",
+        "es": "Alertas GPS de radares y tramo en Taiwán"
+      }
+    },
+    {
+      "id": "nihongo",
+      "category": "language",
+      "iosAppId": "6836279889",
+      "iosBundleId": "com.chiangkevin.kanamaster",
+      "androidPackage": "fun.appengine.nihongo",
+      "iconUrl": "https://appengine.fun/images/icon_nihongo.webp",
+      "websiteUrl": "https://nihongo.appengine.fun",
+      "accentHex": "#818CF8",
+      "regions": ["*"],
+      "priority": 88,
+      "affinity": ["koreango", "englishgo", "espanolgo", "mandaringo", "roadshield", "workouttimer"],
+      "name": {
+        "en": "NihonGo",
+        "zh-Hant": "NihonGo 旅遊日語",
+        "zh-Hans": "NihonGo 旅游日语",
+        "ja": "NihonGo",
+        "ko": "NihonGo 여행 일본어",
+        "es": "NihonGo Japonés"
+      },
+      "tagline": {
+        "en": "Travel Japanese · 104 Kana & 100 real videos",
+        "zh-Hant": "旅日會話、五十音筆順與 100 實境短片",
+        "zh-Hans": "旅日会话、五十音笔顺与 100 实景短片",
+        "ja": "旅行日本語・104かな＆100実境動画",
+        "ko": "여행 일본어 · 104 가나 & 100 실전 영상",
+        "es": "Japonés de viaje · 104 Kana y 100 vídeos"
+      }
+    },
+    {
+      "id": "englishgo",
+      "category": "language",
+      "iosAppId": "6837609680",
+      "iosBundleId": "com.chiangkevin.englishgo",
+      "androidPackage": "fun.appengine.englishgo",
+      "iconUrl": "https://appengine.fun/images/icon_englishgo.webp",
+      "websiteUrl": "https://englishgo.appengine.fun",
+      "accentHex": "#38BDF8",
+      "regions": ["*"],
+      "priority": 85,
+      "affinity": ["nihongo", "koreango", "espanolgo", "mandaringo", "roadshield", "workouttimer"],
+      "name": {
+        "en": "EnglishGo",
+        "zh-Hant": "EnglishGo 旅遊英語",
+        "zh-Hans": "EnglishGo 旅游英语",
+        "ja": "EnglishGo 旅行英語",
+        "ko": "EnglishGo 여행 영어",
+        "es": "EnglishGo Inglés"
+      },
+      "tagline": {
+        "en": "Travel English · 44 US/UK IPA & 100 videos",
+        "zh-Hant": "旅遊英語、44 美英音標與雙向即時口譯",
+        "zh-Hans": "旅游英语、44 美语音标与双向实时翻译",
+        "ja": "旅行英語・米英44 IPA＆100実境動画",
+        "ko": "여행 영어 · 44 US/UK IPA & 100 영상",
+        "es": "Inglés de viaje · 44 IPA US/UK y 100 vídeos"
+      }
+    },
+    {
+      "id": "koreango",
+      "category": "language",
+      "iosAppId": "6838241626",
+      "iosBundleId": "com.chiangkevin.koreango",
+      "androidPackage": "fun.appengine.koreango",
+      "iconUrl": "https://appengine.fun/images/icon_koreango.webp",
+      "websiteUrl": "https://koreango.appengine.fun",
+      "accentHex": "#2DD4BF",
+      "regions": ["*"],
+      "priority": 82,
+      "affinity": ["nihongo", "englishgo", "espanolgo", "mandaringo", "roadshield"],
+      "name": {
+        "en": "KoreanGo",
+        "zh-Hant": "KoreanGo 旅遊韓語",
+        "zh-Hans": "KoreanGo 旅游韩语",
+        "ja": "KoreanGo 旅行韓国語",
+        "ko": "KoreanGo",
+        "es": "KoreanGo Coreano"
+      },
+      "tagline": {
+        "en": "Travel Korean · 40 Hangul & 100 Seoul videos",
+        "zh-Hant": "旅遊韓語、四十音手寫與 100 首爾短片",
+        "zh-Hans": "旅游韩语、四十音手写与 100 首尔短片",
+        "ja": "旅行韓国語・40ハングル＆100ソウル動画",
+        "ko": "여행 한국어 · 한글 40자 & 100 영상",
+        "es": "Coreano de viaje · 40 Hangul y 100 vídeos"
+      }
+    },
+    {
+      "id": "espanolgo",
+      "category": "language",
+      "iosAppId": "6837611917",
+      "iosBundleId": "com.chiangkevin.espanolgo",
+      "androidPackage": "fun.appengine.espanolgo",
+      "iconUrl": "https://appengine.fun/images/icon_espanolgo.webp",
+      "websiteUrl": "https://espanolgo.appengine.fun",
+      "accentHex": "#FB7185",
+      "regions": ["*"],
+      "priority": 80,
+      "affinity": ["englishgo", "nihongo", "koreango", "mandaringo"],
+      "name": {
+        "en": "EspanolGo",
+        "zh-Hant": "EspanolGo 旅遊西語",
+        "zh-Hans": "EspanolGo 旅游西语",
+        "ja": "EspanolGo スペイン語",
+        "ko": "EspanolGo 스페인어",
+        "es": "EspanolGo Español"
+      },
+      "tagline": {
+        "en": "Travel Spanish · 32 sounds & 100 videos",
+        "zh-Hant": "旅遊西語、32 音標發音與 100 實境短片",
+        "zh-Hans": "旅游西语、32 音标发音与 100 实景短片",
+        "ja": "旅行スペイン語・32音声＆100動画",
+        "ko": "여행 스페인어 · 32 발음 & 100 영상",
+        "es": "Español de viaje · 32 sonidos y 100 vídeos"
+      }
+    },
+    {
+      "id": "mandaringo",
+      "category": "language",
+      "iosAppId": "6838245896",
+      "iosBundleId": "com.chiangkevin.mandaringo",
+      "androidPackage": "fun.appengine.mandaringo",
+      "iconUrl": "https://appengine.fun/images/icon_mandaringo.webp",
+      "websiteUrl": "https://mandaringo.appengine.fun",
+      "accentHex": "#F59E0B",
+      "regions": ["*"],
+      "priority": 78,
+      "affinity": ["nihongo", "koreango", "englishgo", "espanolgo"],
+      "name": {
+        "en": "MandarinGo",
+        "zh-Hant": "MandarinGo 華語雙軌",
+        "zh-Hans": "MandarinGo 汉语双轨",
+        "ja": "MandarinGo 中国語",
+        "ko": "MandarinGo 중국어",
+        "es": "MandarinGo Mandarín"
+      },
+      "tagline": {
+        "en": "Taiwan Zhuyin & Pinyin · 100 travel videos",
+        "zh-Hant": "台灣注音與拼音一鍵切換・100 實境短片",
+        "zh-Hans": "台湾注音与拼音一键切换・100 实景短片",
+        "ja": "台湾注音＆ピンイン切替・100会話動画",
+        "ko": "대만 주음·병음 전환 & 100 실전 영상",
+        "es": "Zhuyin de Taiwán y Pinyin · 100 vídeos"
+      }
+    }
+  ]
+}

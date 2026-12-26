@@ -47,9 +47,14 @@ Allow: /
 Sitemap: https://appengine.fun/sitemap.xml
 """
 
+# Read crosspromo.json API payload
+with open(os.path.join(base_dir, "public", "crosspromo.json"), "r", encoding="utf-8") as f:
+    CROSSPROMO_JSON = json.dumps(json.loads(f.read()), ensure_ascii=False)
+
 worker_js = f"""
 const IMAGES = {json.dumps(IMAGES)};
 const PAGES = {json.dumps(PAGES)};
+const CROSSPROMO_JSON = {json.dumps(CROSSPROMO_JSON)};
 
 function base64ToUint8Array(base64) {{
   const binaryString = atob(base64);
@@ -84,6 +89,16 @@ export default {{
   async fetch(request, env, ctx) {{
     const url = new URL(request.url);
     const pathname = url.pathname;
+
+    if (pathname === "/api/crosspromo.json" || pathname === "/crosspromo.json") {{
+      return new Response(CROSSPROMO_JSON, {{
+        headers: {{
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "public, max-age=3600, stale-while-revalidate=86400",
+          "access-control-allow-origin": "*"
+        }}
+      }});
+    }}
 
     if (pathname === "/sitemap.xml") {{
       return new Response(`{sitemap_xml}`, {{
