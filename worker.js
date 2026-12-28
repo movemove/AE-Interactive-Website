@@ -37,6 +37,11 @@ export default {
     const url = new URL(request.url);
     const pathname = url.pathname;
 
+    if (url.hostname === "www.appengine.fun") {
+      url.hostname = "appengine.fun";
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (pathname === "/api/crosspromo.json" || pathname === "/crosspromo.json") {
       return new Response(CROSSPROMO_JSON, {
         headers: {
