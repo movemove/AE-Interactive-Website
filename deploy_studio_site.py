@@ -21,6 +21,13 @@ for code in ("en", "zh-Hant", "zh-Hans", "ja", "ko", "es"):
     with open(os.path.join(base_dir, "public", fname), "r", encoding="utf-8") as f:
         PAGES[code] = f.read()
 
+LEGAL_PAGES = {}
+for slug in ("privacy", "terms", "delete-account"):
+    legal_path = os.path.join(base_dir, "public", f"{slug}.html")
+    if os.path.exists(legal_path):
+        with open(legal_path, "r", encoding="utf-8") as f:
+            LEGAL_PAGES[slug] = f.read()
+
 _LANG_CODES = ("en", "zh-Hant", "zh-Hans", "ja", "ko", "es")
 _XHTML_LINKS = "\n".join(
     [f'    <xhtml:link rel="alternate" hreflang="{c}" href="{"https://appengine.fun/" if c == "en" else f"https://appengine.fun/?lang={c}"}"/>' for c in _LANG_CODES]
@@ -54,6 +61,7 @@ with open(os.path.join(base_dir, "public", "crosspromo.json"), "r", encoding="ut
 worker_js = f"""
 const IMAGES = {json.dumps(IMAGES)};
 const PAGES = {json.dumps(PAGES)};
+const LEGAL_PAGES = {json.dumps(LEGAL_PAGES)};
 const CROSSPROMO_JSON = {json.dumps(CROSSPROMO_JSON)};
 
 function base64ToUint8Array(base64) {{
@@ -115,6 +123,29 @@ export default {{
       return new Response(`{robots_txt}`, {{
         headers: {{ "content-type": "text/plain;charset=UTF-8", "cache-control": "public, max-age=86400" }}
       }});
+    }}
+
+    const legalKey = pathname.replace(/^\\/+|\\/+$/g, "").replace(/\\.html$/, "");
+    if (legalKey === "privacy" || legalKey === "privacy-policy") {{
+      if (LEGAL_PAGES["privacy"]) {{
+        return new Response(LEGAL_PAGES["privacy"], {{
+          headers: {{ "content-type": "text/html;charset=UTF-8", "cache-control": "public, max-age=3600" }}
+        }});
+      }}
+    }}
+    if (legalKey === "terms" || legalKey === "terms-of-use") {{
+      if (LEGAL_PAGES["terms"]) {{
+        return new Response(LEGAL_PAGES["terms"], {{
+          headers: {{ "content-type": "text/html;charset=UTF-8", "cache-control": "public, max-age=3600" }}
+        }});
+      }}
+    }}
+    if (legalKey === "delete-account" || legalKey === "account-deletion") {{
+      if (LEGAL_PAGES["delete-account"]) {{
+        return new Response(LEGAL_PAGES["delete-account"], {{
+          headers: {{ "content-type": "text/html;charset=UTF-8", "cache-control": "public, max-age=3600" }}
+        }});
+      }}
     }}
 
     if (pathname.startsWith("/images/")) {{
