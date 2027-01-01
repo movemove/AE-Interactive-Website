@@ -101,6 +101,8 @@ STILLTIDE_APPSTORE = "https://apps.apple.com/app/id6849401079"
 STILLTIDE_GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=fun.appengine.stilltide"
 ROADSHIELD_APPSTORE = "https://apps.apple.com/tw/app/id6847914814"
 ROADSHIELD_GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=fun.appengine.roadshield"
+AENOTES_APPSTORE = "https://apps.apple.com/app/id6849810540"
+AENOTES_GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.chiangkevin.aedraw"
 
 languages = {
     "en": {
@@ -118,6 +120,10 @@ languages = {
         "stat_4": "🔒 Offline-First Privacy",
         "apps_title": "Our Flagship Ecosystem",
         "stilltide_tag": "SLEEP & CALM SANCTUARY • V1.2.0 • iOS & ANDROID",
+        "aenotes_tag": "VOICE JOURNAL & DRAW PLAY • V1.0 • iOS & ANDROID",
+        "aenotes_title": "AE Notes",
+        "aenotes_subtitle": "Private Daily Voice & Fitness Journal + 6-Language Draw & Guess",
+        "aenotes_desc": "Offline-first voice, sketch, and 10-category fitness/meal journal synced privately via iCloud or Google Drive — paired with cross-platform 2,005-prompt 6-language Draw & Guess with friends. Zero ads, no subscriptions.",
         "stilltide_title": "Stilltide",
         "stilltide_subtitle": "Sleep, Deep Rest & Calm Audio Sanctuary",
         "stilltide_desc": "438 original trilingual sleep, deep rest, and calm journeys paired with 6 stereo white noise soundscapes, 3-minute guided breathing, and airplane-mode offline packs. Zero ads, zero data tracking.",
@@ -171,6 +177,10 @@ languages = {
         "stat_4": "🔒 離線優先本機隱私",
         "apps_title": "主打產品生態系",
         "stilltide_tag": "助眠與靜心避風港 • V1.2.0 • iOS & ANDROID",
+        "aenotes_tag": "語音日誌與畫猜 • V1.0 • iOS & ANDROID",
+        "aenotes_title": "AE Notes",
+        "aenotes_subtitle": "私人語音手繪與健身日誌 ＋ 跨平台 6 語你畫我猜",
+        "aenotes_desc": "離線優先的語音、手繪、重訓與飲食拍照 10 大分類日誌（私人 iCloud／Google 雲端備份），同時內建 2,005 題六語跨 iPhone、iPad、Android 好友你畫我猜。零廣告、免訂閱。",
         "stilltide_title": "靜潮 Stilltide",
         "stilltide_subtitle": "三語深眠引導與立體聲自然白噪音",
         "stilltide_desc": "收錄 438 支原創中英西三語助眠、深休與靜心音檔（含 120 支 15–35 分鐘長篇），結合 6 種無縫立體聲自然白噪音、3 分鐘呼吸暖身與飛航離線下載，零廣告、零追蹤。",
@@ -224,6 +234,10 @@ languages = {
         "stat_4": "🔒 离线优先本地隐私",
         "apps_title": "主打产品生态系",
         "stilltide_tag": "助眠与静心避风港 • V1.2.0 • iOS & ANDROID",
+        "aenotes_tag": "语音日志与画猜 • V1.0 • iOS & ANDROID",
+        "aenotes_title": "AE Notes",
+        "aenotes_subtitle": "私人语音手绘与健身日志 ＋ 跨平台 6 语你画我猜",
+        "aenotes_desc": "离线优先的语音、手绘、训练与饮食拍照 10 大分类日志，内置 2,005 题六语跨 iPhone、iPad、Android 好友你画我猜。零广告、免订阅。",
         "stilltide_title": "静潮 Stilltide",
         "stilltide_subtitle": "三语深眠引导与立体声自然白噪音",
         "stilltide_desc": "收录 438 支原创中英西三语助眠、深休与静心音档（含 120 支 15–35 分钟长篇），结合 6 种无缝立体声自然白噪音、3 分钟呼吸暖身与离线下载，零广告、零追踪。",
@@ -277,6 +291,10 @@ languages = {
         "stat_4": "🔒 オフライン重視のプライバシー",
         "apps_title": "フラッグシップ・エコシステム",
         "stilltide_tag": "睡眠＆リラックス • V1.2.0 • iOS & ANDROID",
+        "aenotes_tag": "音声日記＆お絵かき • V1.0 • iOS & ANDROID",
+        "aenotes_title": "AE Notes",
+        "aenotes_subtitle": "オフライン音声・筋トレ日記 ＋ 6言語お絵かきクイズ",
+        "aenotes_desc": "音声・手書き・10カテゴリの筋トレ＆食事日記をオフライン保存。さらに iOS・Android 間で遊べる6言語 2,005問のお絵かきクイズを搭載。広告ゼロ・サブスク不要。",
         "stilltide_title": "Stilltide",
         "stilltide_subtitle": "睡眠・深い休息・環境音オーディオ・サンクチュアリ",
         "stilltide_desc": "438本の3言語オリジナル睡眠・リラックス音声（15〜35分の長編120本含む）と6種のステレオ自然ホワイトノイズ、3分呼吸ガイドを収録。広告ゼロ・追跡ゼロ・オフライン再生対応。",
@@ -330,6 +348,10 @@ languages = {
         "stat_4": "🔒 오프라인 중심 프라이버시",
         "apps_title": "대표 앱 생태계",
         "stilltide_tag": "수면 & 휴식 오디오 • V1.2.0 • iOS & ANDROID",
+        "aenotes_tag": "음성 일기 & 그림 퀴즈 • V1.0 • iOS & ANDROID",
+        "aenotes_title": "AE Notes",
+        "aenotes_subtitle": "오프라인 음성·운동 일기 + 6개 언어 친구 그림 퀴즈",
+        "aenotes_desc": "음성·스케치·10가지 맞춤 운동/식단 일기를 오프라인으로 보관하고, iOS·Android 친구들과 6개 언어 2,005문제 그림 퀴즈를 즐기세요. 광고·구독 없음.",
         "stilltide_title": "Stilltide",
         "stilltide_subtitle": "깊은 수면과 고요한 휴식을 위한 오디오 쉼터",
         "stilltide_desc": "438편의 3개국어 오리지널 수면·명상 오디오, 6가지 스테레오 자연 백색소음, 3분 호흡 가이드를 광고와 추적 없이 오프라인으로 제공합니다.",
@@ -383,6 +405,10 @@ languages = {
         "stat_4": "🔒 Privacidad Offline",
         "apps_title": "Nuestro Ecosistema Destacado",
         "stilltide_tag": "SUEÑO Y CALMA • V1.2.0 • iOS Y ANDROID",
+        "aenotes_tag": "DIARIO Y DIBUJO • V1.0 • iOS Y ANDROID",
+        "aenotes_title": "AE Notes",
+        "aenotes_subtitle": "Diario Privado de Voz y Fitness + Dibuja y Adivina en 6 Idiomas",
+        "aenotes_desc": "Diario offline de voz, dibujo y 10 categorías con respaldo privado en iCloud o Google Drive, más juego multiplataforma con 2,005 palabras en 6 idiomas. Sin anuncios ni suscripciones.",
         "stilltide_title": "Stilltide",
         "stilltide_subtitle": "Santuario de Sueño, Descanso Profundo y Calma",
         "stilltide_desc": "438 sesiones originales trilingües de sueño y descanso junto a 6 paisajes de ruido blanco estéreo, respiración guiada de 3 minutos y descargas sin conexión. Sin anuncios ni rastreo.",
@@ -974,6 +1000,20 @@ html_template = """<!DOCTYPE html>
   <div class="container" id="apps">
     <div class="section-title">{t[apps_title]}</div>
 
+    <!-- AE Notes Dual-Platform Flagship -->
+    <div class="app-card" style="margin-bottom: 24px; border-color: rgba(129, 140, 248, 0.35);">
+      <img src="/images/icon_aenotes.webp" alt="AE Notes" class="app-icon-hero" width="68" height="68" style="border-radius: 16px;">
+      <div class="tag">{t[aenotes_tag]}</div>
+      <div class="app-title" style="font-size: clamp(26px, 3.6vw, 34px);">{t[aenotes_title]}</div>
+      <div class="app-subtitle" style="font-size: 16.5px; color: #a5b4fc;">{t[aenotes_subtitle]}</div>
+      <p class="app-desc" style="font-size: 15px; margin-bottom: 22px;">{t[aenotes_desc]}</p>
+      <div style="display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap;">
+        <a href="https://notes.appengine.fun/?lang={lang_code}" target="_blank" rel="noopener noreferrer" class="btn" style="background: linear-gradient(135deg, #38bdf8 0%, #6366f1 100%); color: #fff; border: none;">{t[btn_website]}</a>
+        <a href="{AENOTES_APPSTORE}" target="_blank" rel="noopener noreferrer" class="btn">{t[btn_appstore]}</a>
+        <a href="{AENOTES_GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer" class="btn btn-play">{t[btn_googleplay]}</a>
+      </div>
+    </div>
+
     <!-- Stilltide & RoadShield Dual-Platform Flagships -->
     <div class="flagship-pair-grid">
       <div class="app-card compact-card stilltide-card">
@@ -1323,6 +1363,8 @@ def gen_html(lang: str) -> str:
         STILLTIDE_GOOGLE_PLAY=STILLTIDE_GOOGLE_PLAY,
         ROADSHIELD_APPSTORE=ROADSHIELD_APPSTORE,
         ROADSHIELD_GOOGLE_PLAY=ROADSHIELD_GOOGLE_PLAY,
+        AENOTES_APPSTORE=AENOTES_APPSTORE,
+        AENOTES_GOOGLE_PLAY=AENOTES_GOOGLE_PLAY,
         schema_json=build_schema(lang),
         lang_cards_html=build_lang_cards(lang),
         **colors,

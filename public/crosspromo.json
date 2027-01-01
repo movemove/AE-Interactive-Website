@@ -24,6 +24,35 @@
   },
   "apps": [
     {
+      "id": "aenotes",
+      "category": "productivity",
+      "iosAppId": "6849810540",
+      "iosBundleId": "com.chiangkevin.inkvoicenotes",
+      "androidPackage": "com.chiangkevin.aedraw",
+      "iconUrl": "https://appengine.fun/images/icon_aenotes.webp",
+      "websiteUrl": "https://notes.appengine.fun",
+      "accentHex": "#6366F1",
+      "regions": ["*"],
+      "priority": 98,
+      "affinity": ["stilltide", "workouttimer", "roadshield", "nihongo", "englishgo", "koreango", "espanolgo", "mandaringo"],
+      "name": {
+        "en": "AE Notes",
+        "zh-Hant": "AE Notes 語音日誌與畫猜",
+        "zh-Hans": "AE Notes 语音日志与画猜",
+        "ja": "AE Notes",
+        "ko": "AE Notes",
+        "es": "AE Notes"
+      },
+      "tagline": {
+        "en": "Private Voice & Fitness Journal + 6-Lang Draw & Guess",
+        "zh-Hant": "離線語音手繪日誌 ＋ 跨平台 6 語你畫我猜",
+        "zh-Hans": "离线语音手绘日志 ＋ 跨平台 6 语你画我猜",
+        "ja": "音声・筋トレ日記 ＋ 6言語お絵かきクイズ",
+        "ko": "음성·운동 일기 + 6개 언어 친구 그림 퀴즈",
+        "es": "Diario de voz y fitness + Dibuja y Adivina en 6 idiomas"
+      }
+    },
+    {
       "id": "stilltide",
       "category": "wellness",
       "iosAppId": "6849401079",
